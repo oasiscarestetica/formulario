@@ -118,9 +118,7 @@
         .hero .box { max-width: 500px; margin: 0 auto; text-align: center; }
 
         .logo { line-height: 1; }
-        .logo strong { display: block; font-size: 31px; font-weight: 900; letter-spacing: 0.18em; padding-left: 0.18em; color: var(--white); }
-        .logo strong i { font-style: normal; color: var(--red); }
-        .logo span { display: block; margin-top: 9px; font-size: 11px; font-weight: 600; letter-spacing: 0.42em; padding-left: 0.42em; color: var(--gray); }
+        .logo img { width: min(320px, 82vw); height: auto; margin: 0 auto; filter: drop-shadow(0 6px 22px rgba(220, 38, 38, 0.18)); }
 
         .selo {
             display: inline-flex; align-items: center; gap: 8px;
@@ -339,8 +337,7 @@
             border-top: 1px solid var(--border);
             background: #070707; text-align: center;
         }
-        footer .f-logo { font-size: 15px; font-weight: 900; letter-spacing: 0.16em; color: var(--white); }
-        footer .f-logo i { font-style: normal; color: var(--red); }
+        footer .f-logo { width: 150px; height: auto; margin: 0 auto 4px; }
         footer p { margin-top: 8px; font-size: 12.5px; color: var(--gray); }
         footer p + p { margin-top: 4px; font-size: 12px; color: var(--dim); }
         footer a { color: #D4D4D8; text-decoration: none; white-space: nowrap; }
@@ -382,7 +379,6 @@
             .btn-wa { font-size: 16.5px; gap: 10px; padding: 0 16px; }
         }
         @media (max-width: 350px) {
-            .logo strong { font-size: 25px; }
             .btn-wa { font-size: 15px; gap: 8px; padding: 0 12px; }
             .btn-wa svg { width: 22px; height: 22px; }
         }
@@ -419,8 +415,7 @@
         <div class="wrap">
             <div class="box">
                 <div class="logo">
-                    <strong>OÁSIS <i>CAR</i></strong>
-                    <span>ESTÉTICA AUTOMOTIVA</span>
+                    <img src="assets/logo-oasis-car.webp" alt="Oásis Car Estética Automotiva" width="760" height="257" fetchpriority="high">
                 </div>
 
                 <div class="selo">
@@ -703,7 +698,7 @@
     </main>
 
     <footer>
-        <div class="f-logo">OÁSIS <i>CAR</i></div>
+        <img class="f-logo" src="assets/logo-oasis-car.webp" alt="Oásis Car Estética Automotiva" width="760" height="257" decoding="async">
         <p>Oásis Car Estética Automotiva — Ribeirão Preto, SP</p>
         <p>Atendimento exclusivo com hora marcada • WhatsApp <a data-wa="rodape" href="https://wa.me/5516991408438?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20gostaria%20de%20um%20or%C3%A7amento.">(16) 99140-8438</a></p>
     </footer>
