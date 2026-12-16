@@ -246,18 +246,24 @@
         /* ---------- Lista de serviços ---------- */
         .card-head > div { min-width: 0; }
         .card-count { display: block; margin-top: 2px; font-size: 12px; font-weight: 600; color: var(--dim); }
-        .svc-list { list-style: none; margin-top: 16px; border-top: 1px solid var(--border); }
+        .svc-list { list-style: none; margin-top: 18px; border-top: 1px solid var(--border); }
         .svc {
-            display: flex; align-items: center; justify-content: space-between; gap: 12px;
-            min-height: 48px; padding: 4px 2px;
+            display: flex; align-items: flex-start; justify-content: space-between; gap: 14px;
+            padding: 14px 2px;
             border-bottom: 1px solid var(--border);
-            font-size: 15px; font-weight: 600; color: var(--text); text-decoration: none;
-            transition: color .2s;
+            text-decoration: none;
         }
-        .svc-list li:last-child .svc { border-bottom: 0; padding-bottom: 0; }
-        .svc svg { width: 20px; height: 20px; flex-shrink: 0; color: var(--wa); opacity: .85; transition: transform .2s, opacity .2s; }
-        .svc:hover, .svc:active { color: var(--white); }
-        .svc:hover svg, .svc:active svg { opacity: 1; transform: scale(1.1); }
+        .svc-list li:last-child .svc { border-bottom: 0; padding-bottom: 2px; }
+        .svc-txt { min-width: 0; }
+        .svc-txt strong { display: block; font-size: 15px; font-weight: 700; color: var(--text); line-height: 1.3; transition: color .2s; }
+        .svc-txt span { display: block; margin-top: 4px; font-size: 13.5px; color: var(--gray); line-height: 1.5; }
+        .svc svg {
+            width: 34px; height: 34px; padding: 7px; flex-shrink: 0; margin-top: -3px;
+            border-radius: 10px; background: rgba(37,211,102,0.1); border: 1px solid rgba(37,211,102,0.22);
+            color: var(--wa); transition: transform .2s, background .2s;
+        }
+        .svc:hover .svc-txt strong, .svc:active .svc-txt strong { color: var(--white); }
+        .svc:hover svg, .svc:active svg { background: rgba(37,211,102,0.18); transform: scale(1.06); }
 
         /* ---------- Avaliações ---------- */
         .aval { border-top: 1px solid var(--border); }
@@ -522,26 +528,40 @@
                                 <span class="card-count">5 serviços</span>
                             </div>
                         </div>
-                        <p>Remove micro-riscos e marcas de lavagem e protege com camada cerâmica de alta durabilidade contra sol, chuva ácida e sujeira, preservando o valor do carro.</p>
                         <ul class="svc-list">
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20polimento%20comercial.">
-                                <span>Polimento comercial</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20polimento%20comercial." aria-label="Pedir orçamento de Polimento comercial no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Polimento comercial</strong>
+                                    <span>Realça o brilho e suaviza marcas leves do dia a dia, devolvendo aspecto renovado e valor estético ao veículo.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20polimento%20t%C3%A9cnico.">
-                                <span>Polimento técnico</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20polimento%20t%C3%A9cnico." aria-label="Pedir orçamento de Polimento técnico no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Polimento técnico</strong>
+                                    <span>Corrige defeitos localizados, riscos superficiais e marcas de lavagem com precisão, restaurando a nitidez e a profundidade do verniz.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20vitrifica%C3%A7%C3%A3o%20de%20pintura.">
-                                <span>Vitrificação de pintura</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20vitrifica%C3%A7%C3%A3o%20de%20pintura." aria-label="Pedir orçamento de Vitrificação de pintura no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Vitrificação de pintura</strong>
+                                    <span>Cria uma camada protetora de alta resistência contra sol, chuva ácida, seiva e sujeira, facilitando a limpeza e preservando o padrão da pintura por muito mais tempo.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20descontamina%C3%A7%C3%A3o%20de%20pintura.">
-                                <span>Descontaminação de pintura</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20descontamina%C3%A7%C3%A3o%20de%20pintura." aria-label="Pedir orçamento de Descontaminação de pintura no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Descontaminação de pintura</strong>
+                                    <span>Remove impurezas encrustadas que a lavagem comum não tira, deixando o verniz liso e pronto para receber proteção com máxima aderência.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20selante%20de%20prote%C3%A7%C3%A3o.">
-                                <span>Selante de proteção</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20selante%20de%20prote%C3%A7%C3%A3o." aria-label="Pedir orçamento de Selante de proteção no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Selante de proteção</strong>
+                                    <span>Forma uma película protetora com brilho intenso e repelência, ajudando a manter o carro limpo por mais tempo e protegendo contra agressões externas.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
                         </ul>
@@ -554,18 +574,26 @@
                                 <span class="card-count">3 serviços</span>
                             </div>
                         </div>
-                        <p>Tira o amarelado dos faróis e devolve a cor e o acabamento dos plásticos, por dentro e por fora. Visual renovado e iluminação mais segura.</p>
                         <ul class="svc-list">
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20restaura%C3%A7%C3%A3o%20de%20farol.">
-                                <span>Restauração de farol</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20restaura%C3%A7%C3%A3o%20de%20farol." aria-label="Pedir orçamento de Restauração de farol no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Restauração de farol</strong>
+                                    <span>Remove o amarelado e a opacidade das lentes, devolvendo estética limpa e mais visibilidade e segurança à noite.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20restaura%C3%A7%C3%A3o%20de%20pl%C3%A1stico%20interno.">
-                                <span>Restauração de plástico interno</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20restaura%C3%A7%C3%A3o%20de%20pl%C3%A1stico%20interno." aria-label="Pedir orçamento de Restauração de plástico interno no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Restauração de plástico interno</strong>
+                                    <span>Revitaliza acabamentos internos ressecados ou opacos, devolvendo tom uniforme e aparência cuidada ao habitáculo.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20restaura%C3%A7%C3%A3o%20de%20pl%C3%A1stico%20externo.">
-                                <span>Restauração de plástico externo</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20restaura%C3%A7%C3%A3o%20de%20pl%C3%A1stico%20externo." aria-label="Pedir orçamento de Restauração de plástico externo no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Restauração de plástico externo</strong>
+                                    <span>Recupera frisos, caixas e acabamentos externos desgastados pelo sol, eliminando o aspecto esbranquiçado e elevando o conjunto visual do carro.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
                         </ul>
@@ -578,26 +606,40 @@
                                 <span class="card-count">5 serviços</span>
                             </div>
                         </div>
-                        <p>Limpeza técnica que não agride verniz, plásticos nem couro, com atenção minuciosa a cada acabamento, por dentro e por fora.</p>
                         <ul class="svc-list">
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20lavagem%20t%C3%A9cnica.">
-                                <span>Lavagem técnica</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20lavagem%20t%C3%A9cnica." aria-label="Pedir orçamento de Lavagem técnica no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Lavagem técnica</strong>
+                                    <span>Limpeza criteriosa e segura com produtos adequados para remover sujeira sem agredir verniz, borrachas ou acabamentos.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20lavagem%20detalhada.">
-                                <span>Lavagem detalhada</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20lavagem%20detalhada." aria-label="Pedir orçamento de Lavagem detalhada no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Lavagem detalhada</strong>
+                                    <span>Cuidado minucioso em cantos, emblemas, rodas e áreas de difícil acesso, entregando um nível superior de acabamento em cada detalhe.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20higieniza%C3%A7%C3%A3o%20de%20banco.">
-                                <span>Higienização de banco</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20higieniza%C3%A7%C3%A3o%20de%20banco." aria-label="Pedir orçamento de Higienização de banco no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Higienização de banco</strong>
+                                    <span>Remove sujeira profunda, odores e microrganismos dos bancos, deixando o interior mais saudável, agradável e bem cuidado.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20hidrata%C3%A7%C3%A3o%20de%20banco.">
-                                <span>Hidratação de banco</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20hidrata%C3%A7%C3%A3o%20de%20banco." aria-label="Pedir orçamento de Hidratação de banco no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Hidratação de banco</strong>
+                                    <span>Nutre e devolve maciez ao couro, prevenindo ressecamento, trincas e desgaste precoce com acabamento natural.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
-                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20hidrata%C3%A7%C3%A3o%20interna.">
-                                <span>Hidratação interna</span>
+                            <li><a class="svc" data-wa="servico" href="https://wa.me/5516991408438?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20O%C3%A1sis%20Car%20e%20quero%20um%20or%C3%A7amento%20de%20hidrata%C3%A7%C3%A3o%20interna." aria-label="Pedir orçamento de Hidratação interna no WhatsApp">
+                                <span class="svc-txt">
+                                    <strong>Hidratação interna</strong>
+                                    <span>Protege e condiciona superfícies internas para evitar ressecamento e perda de cor, mantendo o interior com aspecto renovado.</span>
+                                </span>
                                 <svg aria-hidden="true"><use href="#i-wa"/></svg>
                             </a></li>
                         </ul>
